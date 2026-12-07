@@ -5,7 +5,6 @@ import pytesseract
 import numpy as np
 import cv2
 import json
-from transformers import pipeline
 from huggingface_hub import InferenceClient
 import datetime
 from frappe.utils import get_datetime
